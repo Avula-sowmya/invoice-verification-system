@@ -104,7 +104,7 @@ invoice-verification-system/
 
 ```bash
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
+git clone https://github.com/Avula-sowmya/invoice-verification-system.git
 
 cd invoice-verification-system
 
@@ -201,4 +201,6 @@ This is a prototype for invoice verification and human review. It does not autom
 
 
 All sample invoices used for testing are fictional.
+
+
 
