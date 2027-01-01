@@ -1,4 +1,4 @@
-\# Invoice Verification System
+﻿\# Invoice Verification System
 
 
 
@@ -60,35 +60,35 @@ A Python and Streamlit application that extracts invoice information from PDF do
 
 invoice-verification-system/
 
-├── app.py
+Γö£ΓöÇΓöÇ app.py
 
-├── requirements.txt
+Γö£ΓöÇΓöÇ requirements.txt
 
-├── README.md
+Γö£ΓöÇΓöÇ README.md
 
-├── QUESTIONS\_AND\_ASSUMPTIONS.md
+Γö£ΓöÇΓöÇ QUESTIONS\_AND\_ASSUMPTIONS.md
 
-├── verification\_log.md
+Γö£ΓöÇΓöÇ verification\_log.md
 
-├── .gitignore
+Γö£ΓöÇΓöÇ .gitignore
 
-├── modules/
+Γö£ΓöÇΓöÇ modules/
 
-│   ├── \_\_init\_\_.py
+Γöé   Γö£ΓöÇΓöÇ \_\_init\_\_.py
 
-│   ├── ocr.py
+Γöé   Γö£ΓöÇΓöÇ ocr.py
 
-│   ├── extraction.py
+Γöé   Γö£ΓöÇΓöÇ extraction.py
 
-│   ├── validation.py
+Γöé   Γö£ΓöÇΓöÇ validation.py
 
-│   └── duplicate\_check.py
+Γöé   ΓööΓöÇΓöÇ duplicate\_check.py
 
-├── test\_invoices/
+Γö£ΓöÇΓöÇ test\_invoices/
 
-├── uploads/
+Γö£ΓöÇΓöÇ uploads/
 
-└── database/
+ΓööΓöÇΓöÇ database/
 
 ```
 
